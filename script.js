@@ -3,7 +3,7 @@
 ============================================================ */
 
 const allFonts = [
-  //----{ name: 'KD That Appeal Script', cat: 'cuoi',  type: 'traphi',  img: 'images/kdthatappeal.jpg',       link: '1EDhHdQ1sC1tt_qdq0bhAQQfevH52q4qv' },----//
+  { name: 'KD That Appeal Script', cat: 'cuoi',  type: 'traphi',  img: 'images/kdthatappeal.jpg',       link: '1EDhHdQ1sC1tt_qdq0bhAQQfevH52q4qv' },
   { name: 'KD Beyond Perfection', cat: 'cuoi',   type: 'traphi',  img: 'images/kdbeyondperfection.jpg',       link: '1MUVMwI_OJySLzPsfpB1IjlIjylNxnisN' },
   { name: 'KD Aimstesa',        cat: 'cuoi',     type: 'traphi',  img: 'images/kdaimstesa.jpg',       link: '1kfFNmZzP0v_eijMbM-TcYfQFrzcbpCxV' },
   { name: 'KD Kem Doan',        cat: 'khac',     type: 'traphi',  img: 'images/kdkemdoan.jpg',       link: '17j_BgCy0kTpTpNDBRv2Qqpu1guhkY-KD' },
