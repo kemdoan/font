@@ -81,7 +81,6 @@ const allFonts = [
   { name: 'Bộ UTM',    cat: 'kdvip', type: 'kdvip', img: 'images/utm.jpg',  link: '1ruiXTUkIidujNOWiuxZMtxhHkjqfFX-l', updateDate: 'Cập nhật 16/05/26' },
   { name: 'Bộ UVF',    cat: 'kdvip', type: 'kdvip', img: 'images/uvf.jpg',  link: '1t8Sj7490oBEILLxhP-X4zHKp7Kxq-Q30', updateDate: 'Cập nhật 16/05/26' },
   { name: 'Bộ UVN',    cat: 'kdvip', type: 'kdvip', img: 'images/uvn.jpg',  link: '1rOKCA09uJ0sO9Tow8T7Xiq4sQTfAw-ep', updateDate: 'Cập nhật 16/05/26' },
-  { name: 'Bộ VL',     cat: 'kdvip', type: 'kdvip', img: 'images/vl.jpg',   link: '1YG6_CPMY9BBTW7QllQTDsSgkSAsrgk1l', updateDate: 'Cập nhật 16/05/26' },
   { name: 'Bộ VN',     cat: 'kdvip', type: 'kdvip', img: 'images/vn.jpg',   link: '1dc6HpKQ4z7KiTY7qToEboSRjPb7qmXHi', updateDate: 'Cập nhật 16/05/26' },
   { name: 'Bộ VNF',    cat: 'kdvip', type: 'kdvip', img: 'images/vnf.jpg',  link: '1cAC8WEG06G072cFQ_z_phsr_cMj9-l8G', updateDate: 'Cập nhật 16/05/26' },
   { name: 'Bộ VNI',    cat: 'kdvip', type: 'kdvip', img: 'images/vni.jpg',  link: '1T_iFeuONTDQvZmEnMYNTn0gDCFAR2iou', updateDate: 'Cập nhật 16/05/26' },
