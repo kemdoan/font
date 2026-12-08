@@ -248,7 +248,7 @@ function cardHTML(f) {
     btnHTML = `<button class="action-btn dl" onclick='openSlideModal(${JSON.stringify(f.slides)})'>${iconMore} Xem thêm</button>`;
   } else {
 
-    btnHTML = `<button class="action-btn buy" onclick="downloadFont(this,'${resolvedLink}')">${iconCart} VIP</button>`;
+    btnHTML = `<button class="action-btn buy" onclick="downloadFont(this,'${resolvedLink}')">${iconCart} Download</button>`;
   }
 
   const updateBadge = isVip && f.updateDate
