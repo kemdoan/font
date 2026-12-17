@@ -3,6 +3,7 @@
 ============================================================ */
 
 const allFonts = [
+  { name: 'KD Zapanese', cat: 'khac',  type: 'traphi',  img: 'images/kdzapanese.jpg',       link: '1Hjp3axHrd2f8IYLKOlRWhodIO1uAGdrF' },
   { name: 'KD Opuntia', cat: 'khac',  type: 'traphi',  img: 'images/kdopuntia.jpg',       link: '1eLCk4Y4Yp_aOU9iaylMm6JWA3kNF_GnE' },
   { name: 'KD Sanford', cat: 'khac',  type: 'traphi',  img: 'images/kdsanford.jpg',       link: '1p1jhvx4_lZ-QktuY8AHK97lv39mtRW2a' },
   { name: 'KD That Appeal Script', cat: 'cuoi',  type: 'traphi',  img: 'images/kdthatappeal.jpg',       link: '1EDhHdQ1sC1tt_qdq0bhAQQfevH52q4qv' },
