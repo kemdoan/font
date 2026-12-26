@@ -3,6 +3,7 @@
 ============================================================ */
 
 const allFonts = [
+  { name: 'KD Dahlianti Angelina', cat: 'cuoi',  type: 'traphi',  img: 'images/kddahliantiangelina.jpg',       link: '1Te1OylBj72YygnrB_IKS7Mf91wX-nX9V' },
   { name: 'KD Elisabeth Darlington', cat: 'cuoi',  type: 'traphi',  img: 'images/kdelisabethdarlington.jpg',       link: '1RaJhYk3PMU3Ut8ZaDN63ndzQdVghXrv9' },
   { name: 'KD Zapanese', cat: 'khac',  type: 'traphi',  img: 'images/kdzapanese.jpg',       link: '1Hjp3axHrd2f8IYLKOlRWhodIO1uAGdrF' },
   { name: 'KD Opuntia', cat: 'khac',  type: 'traphi',  img: 'images/kdopuntia.jpg',       link: '1eLCk4Y4Yp_aOU9iaylMm6JWA3kNF_GnE' },
