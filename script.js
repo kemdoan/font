@@ -3,6 +3,7 @@
 ============================================================ */
 
 const allFonts = [
+  { name: 'File Vector Đinh Mùi',  cat: 'khac',     type: 'mienphi', img: 'images/kddinhmui.jpg',      link: '1IUx7D6DEX8AIvBqCKEKl0H8vJgRHlhQY', vipLink: '10-rwAiOV1-dIC-ff-okTZoMJ1f1x9TGh' },
   { name: 'File Vector Hỷ - NCĐ', cat: 'cuoi',  type: 'traphi',  img: 'images/HY-NCD.jpg',       link: '1TfVd3USjMdWnlrZ3lqgcnKzdBzDMUHqq' },
   { name: 'KD Dahlianti Angelina', cat: 'cuoi',  type: 'traphi',  img: 'images/kddahliantiangelina.jpg',       link: '1Te1OylBj72YygnrB_IKS7Mf91wX-nX9V' },
   { name: 'KD Elisabeth Darlington', cat: 'cuoi',  type: 'traphi',  img: 'images/kdelisabethdarlington.jpg',       link: '1RaJhYk3PMU3Ut8ZaDN63ndzQdVghXrv9' },
